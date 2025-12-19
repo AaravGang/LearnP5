@@ -2,12 +2,15 @@ var fireworks = [];
 var gravity;
 
 function setup() {
-  createCanvas(windowWidth, 800);
+  createCanvas(windowWidth, windowHeight);
   colorMode(HSB);
   gravity = createVector(0, 0.1);
   stroke(255);
   strokeWeight(4);
   background(0);
+}
+function windowResized() {
+  resizeCanvas(windowWidth, windowHeight);
 }
 
 function draw() {
